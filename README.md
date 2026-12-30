@@ -1,10 +1,6 @@
 <details name="lang">
 <summary><b>🇰🇷 한국어로 보기 (Korean)</b></summary><br>
 
-> 1. 확인할 수 없는 말로 우기거나 나를 속이고 싶지 않다.
-> 2. 만들어서 결과를 보고, 틀렸으면 인정하고 고치고 싶다.
-> 3. 그게 직업만이 아니라 사는 방식이면 좋겠다.
-
 지금은 [재즈 즉흥연주 파트너](https://github.com/ohhalim/realtime-jazz-partner)([🤗 허깅페이스 모델](https://huggingface.co/ohhalim/realtime-jazz-partner))와 [MembershipFlow](https://membershipflow.site)를 만들고 있습니다.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-ko-dark.svg"><img align="left" width="410" src="assets/stats-ko-light.svg" alt="ohhalim의 GitHub 통계: 커밋 언어, 기여 달력, 연속 기여"></picture>
