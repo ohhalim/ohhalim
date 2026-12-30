@@ -179,7 +179,7 @@ def main():
                            ["왼손으로 코드를 치면 AI가 오른손 솔로를", "실시간으로 이어서 연주합니다."],
                            "Python · Aria + LoRA · MLX", commits("fine_tuning_art-tatum_midi_solo"), art_piano, t),
             "membershipflow": card("MembershipFlow", "운영 중 · membershipflow.site",
-                                   ["골프 회원권 거래소 8곳의 시세를 매일 모아", "차트로 보여주고, 목표가에 닿으면 알립니다."],
+                                   ["골프 회원권 거래소 6곳의 시세를 매일 모아", "차트로 보여주고, 목표가에 닿으면 알립니다."],
                                    "Java · Spring Boot · Next.js",
                                    commits("MembershipFlow", "MembershipFlow-front", "MembershipFlow-observability"), art_chart, t),
         }

@@ -1,12 +1,14 @@
-> 1. 확인할 수 없는 말로 우기거나 나를 속이고 싶지 않다.
-> 2. 만들어서 결과를 보고, 틀렸으면 인정하고 고치고 싶다.
-> 3. 그게 직업만이 아니라 사는 방식이면 좋겠다.
+<h2>
+확인할 수 없는 말로 우기거나 나를 속이고 싶지 않다.<br>
+만들어서 결과를 보고, 틀렸으면 인정하고 고치고 싶다.<br>
+그게 직업만이 아니라 사는 방식이면 좋겠다.
+</h2>
 
 지금은 [재즈 즉흥연주 파트너](https://github.com/ohhalim/fine_tuning_art-tatum_midi_solo)와 [MembershipFlow](https://membershipflow.site)를 만들고 있습니다.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img align="left" width="410" src="assets/stats-light.svg" alt="ohhalim의 GitHub 통계: 커밋 언어, 기여 달력, 연속 기여"></picture>
 <a href="https://github.com/ohhalim/fine_tuning_art-tatum_midi_solo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/improv-dark.svg"><img width="410" src="assets/improv-light.svg" alt="재즈 즉흥연주 파트너: 왼손으로 코드를 치면 AI가 오른손 솔로를 실시간으로 이어서 연주합니다."></picture></a>
-<a href="https://github.com/ohhalim/MembershipFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/membershipflow-dark.svg"><img width="410" src="assets/membershipflow-light.svg" alt="MembershipFlow: 골프 회원권 거래소 8곳의 시세를 매일 모아 차트로 보여주고, 목표가에 닿으면 알립니다."></picture></a>
+<a href="https://github.com/ohhalim/MembershipFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/membershipflow-dark.svg"><img width="410" src="assets/membershipflow-light.svg" alt="MembershipFlow: 골프 회원권 거래소 6곳의 시세를 매일 모아 차트로 보여주고, 목표가에 닿으면 알립니다."></picture></a>
 <br clear="all">
 
 ### 재즈 즉흥연주, 여기까지 온 과정
@@ -24,6 +26,19 @@
 | 이어서 치면 솔로가 점점 높은 음으로 올라감 | 음 높이를 맞춘 짝으로 다시 학습 | 4분 연주 66번 중 22번 → 0번 |
 
 채택하지 않은 실험도 [실험 기록](https://github.com/ohhalim/fine_tuning_art-tatum_midi_solo/tree/HEAD/docs/experiments)에 남겼습니다. 위 결과는 모두 자동 측정이고, 사람이 듣고 좋다고 확인한 기록은 아직 없습니다. 다음은 제 연주를 녹음해 가르치고 직접 쳐 보며 판단하는 일입니다.
+
+### MembershipFlow, 혼자 만들고 운영하기
+
+골프 회원권은 거래소마다 가격이 다릅니다. 매일 아침 거래소 6곳의 시세를 모아 최저가와 추이를 보여주고, 목표가에 닿으면 알려 줍니다. 2026년 8월부터 운영하고 있으며, 백엔드와 프론트, 인프라와 장애 대응까지 혼자 맡고 있습니다.
+
+| 막힌 문제 | 고친 방법 | 결과 |
+|---|---|---|
+| 동시 50명이 홈 화면을 열면 느려짐 | 중복 계산을 없애고 캐시 적용 | p95 18초 → 1초 이하 (로컬 재현 측정) |
+| 목표가 알림이 에러도 없이 한 번도 울리지 않음 | 자기 호출로 적용되지 않던 트랜잭션을 분리 | 시세 저장이 커밋된 뒤에 알림 발송 |
+| 서버가 멈추면 감시 도구도 함께 멈춤 | 지표와 로그를 별도 EC2로 이전 | 서비스 서버와 따로 장애를 감시 |
+| 결제 웹훅이 순서가 바뀌거나 두 번 도착 | 늦은 이벤트는 무시하고 중복은 DB 유니크 키로 차단 | Paddle 샌드박스 검증 통과, 실결제는 아직 |
+
+[서비스](https://membershipflow.site) · [코드](https://github.com/ohhalim/MembershipFlow) · [트러블슈팅 17건](https://github.com/ohhalim/MembershipFlow/blob/HEAD/docs/TROUBLESHOOTING.md) · [측정 기록](https://github.com/ohhalim/MembershipFlow/tree/HEAD/docs/evidence)
 
 <p>
 <img src="assets/pills/python.svg" alt="Python" height="28">
