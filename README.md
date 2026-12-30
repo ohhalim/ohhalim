@@ -34,10 +34,6 @@
 <details name="lang" open>
 <summary><b>English</b></summary><br>
 
-> 1. I don't want to insist on things I can't verify, or fool myself.
-> 2. I want to build things, look at the results, and when I'm wrong, admit it and fix it.
-> 3. I hope that is not just how I work, but how I live.
-
 I'm building a [real-time jazz improvisation partner](https://github.com/ohhalim/realtime-jazz-partner) ([model on 🤗 Hugging Face](https://huggingface.co/ohhalim/realtime-jazz-partner)) and [MembershipFlow](https://membershipflow.site).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-en-dark.svg"><img align="left" width="410" src="assets/stats-en-light.svg" alt="GitHub stats for ohhalim: commit languages, contribution calendar, streaks"></picture>
