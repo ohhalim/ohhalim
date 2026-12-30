@@ -5,7 +5,7 @@
 > 2. 만들어서 결과를 보고, 틀렸으면 인정하고 고치고 싶다.
 > 3. 그게 직업만이 아니라 사는 방식이면 좋겠다.
 
-지금은 [재즈 즉흥연주 파트너](https://github.com/ohhalim/realtime-jazz-partner)와 [MembershipFlow](https://membershipflow.site)를 만들고 있습니다.
+지금은 [재즈 즉흥연주 파트너](https://github.com/ohhalim/realtime-jazz-partner)([🤗 허깅페이스 모델](https://huggingface.co/ohhalim/realtime-jazz-partner))와 [MembershipFlow](https://membershipflow.site)를 만들고 있습니다.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-ko-dark.svg"><img align="left" width="410" src="assets/stats-ko-light.svg" alt="ohhalim의 GitHub 통계: 커밋 언어, 기여 달력, 연속 기여"></picture>
 <a href="https://github.com/ohhalim/realtime-jazz-partner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/improv-ko-dark.svg"><img width="410" src="assets/improv-ko-light.svg" alt="재즈 즉흥연주 파트너: 왼손으로 코드를 치면 AI가 오른손 솔로를 실시간으로 이어서 연주합니다."></picture></a>
@@ -20,7 +20,7 @@
 2. **모델 교체.** 2026년 10월 Aria로 바꾸고, 맥에서 실시간으로 이어 연주하도록 MLX 스트리밍을 만들었습니다. 그래도 다시 쓰고 싶은 솔로는 나오지 않았습니다.
 3. **양손 구분.** 12월에 왼손과 오른손을 구분해 배우는 방식으로 바꿨고, 이것이 지금의 실시간 연주가 됐습니다.
 
-**가장 공들인 부분은 개인화입니다.** 양손 연주 녹음 약 30분을 학습해 솔로의 음 선택과 리듬을 그 사람 쪽으로 옮깁니다. 피아니스트 8명의 녹음으로 시험했을 때 음정과 음 간격이 평균 약 25% 본인에 가까워졌지만, 두 명은 거의 변하지 않았습니다. 과정과 한계는 [개인화 문서](https://github.com/ohhalim/realtime-jazz-partner/blob/HEAD/docs/PERSONALIZE.md)에 적었습니다.
+**가장 공들인 부분은 개인화입니다.** 양손 연주 녹음 약 30분을 학습해 솔로의 음 선택과 리듬을 그 사람 쪽으로 옮깁니다. 피아니스트 8명의 녹음으로 시험했을 때 음정과 음 간격이 평균 약 25% 본인에 가까워졌지만, 두 명은 거의 변하지 않았습니다. 과정과 한계는 [개인화 문서](https://github.com/ohhalim/realtime-jazz-partner/blob/HEAD/docs/PERSONALIZE.md)에 적었습니다. 모델과 내 연주를 가르치는 데 필요한 파일은 [허깅페이스](https://huggingface.co/ohhalim/realtime-jazz-partner)에 공개했습니다(애플 실리콘 맥, 비상업적 이용).
 
 | 막힌 문제 | 고친 방법 | 결과 |
 |---|---|---|
@@ -38,7 +38,7 @@
 > 2. I want to build things, look at the results, and when I'm wrong, admit it and fix it.
 > 3. I hope that is not just how I work, but how I live.
 
-I'm building a [real-time jazz improvisation partner](https://github.com/ohhalim/realtime-jazz-partner) and [MembershipFlow](https://membershipflow.site).
+I'm building a [real-time jazz improvisation partner](https://github.com/ohhalim/realtime-jazz-partner) ([model on 🤗 Hugging Face](https://huggingface.co/ohhalim/realtime-jazz-partner)) and [MembershipFlow](https://membershipflow.site).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-en-dark.svg"><img align="left" width="410" src="assets/stats-en-light.svg" alt="GitHub stats for ohhalim: commit languages, contribution calendar, streaks"></picture>
 <a href="https://github.com/ohhalim/realtime-jazz-partner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/improv-en-dark.svg"><img width="410" src="assets/improv-en-light.svg" alt="Realtime Jazz Partner: play chords with your left hand, and the AI improvises the right-hand solo in real time."></picture></a>
@@ -53,7 +53,7 @@ I have been building this alone since November 2025: 2,900+ commits, 168 experim
 2. **Switching models.** In October 2026 I moved to Aria and built MLX streaming so it could keep playing in real time on a Mac. It still did not produce a solo I wanted to use again.
 3. **Separating the hands.** In December I changed the training to tell the left hand from the right. That became today's real-time partner.
 
-**Personalization is where I put the most work.** It trains on about 30 minutes of two-handed playing and moves the solo's note choice and rhythm toward that player. In tests with recordings of eight pianists, intervals and note spacing moved about 25% closer to the player on average, but two of the eight barely changed. The process and its limits are in the [personalization doc](https://github.com/ohhalim/realtime-jazz-partner/blob/HEAD/docs/PERSONALIZE.md) (in Korean).
+**Personalization is where I put the most work.** It trains on about 30 minutes of two-handed playing and moves the solo's note choice and rhythm toward that player. In tests with recordings of eight pianists, intervals and note spacing moved about 25% closer to the player on average, but two of the eight barely changed. The process and its limits are in the [personalization doc](https://github.com/ohhalim/realtime-jazz-partner/blob/HEAD/docs/PERSONALIZE.md) (in Korean). The model and the files needed to teach it your own playing are on [Hugging Face](https://huggingface.co/ohhalim/realtime-jazz-partner) (Apple Silicon Mac, non-commercial use).
 
 | Problem | Fix | Result |
 |---|---|---|
