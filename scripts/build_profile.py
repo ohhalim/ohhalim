@@ -176,7 +176,7 @@ def main():
         files = {
             "stats": stats(user, repos, t),
             "improv": card("재즈 즉흥연주 파트너", "2025.11부터 혼자 개발",
-                           ["왼손으로 코드를 치면 AI가 오른손 솔로를", "실시간으로 이어서 연주합니다."],
+                           ["왼손으로 코드를 치면 AI가 오른손 솔로를 잇고,", "녹음 약 30분으로 연주자의 스타일을 학습합니다."],
                            "Python · Aria + LoRA · MLX", commits("fine_tuning_art-tatum_midi_solo"), art_piano, t),
             "membershipflow": card("MembershipFlow", "운영 중 · membershipflow.site",
                                    ["골프 회원권 거래소 6곳의 시세를 매일 모아", "차트로 보여주고, 목표가에 닿으면 알립니다."],
