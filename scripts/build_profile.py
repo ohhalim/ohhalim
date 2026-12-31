@@ -37,7 +37,7 @@ TEXT = {
                                            ("Busiest day", f"{peak:,}"), ("Daily average", f"{avg:.1f}")],
         stats_title=f"{LOGIN} GitHub stats", commits=lambda n: f"{n:,} commits in the past year",
         target="Price alert",
-        improv=("Realtime Jazz Partner", "Solo project since Nov 2025",
+        improv=("Train Your Own Realtime Jazz Improviser", "",
                 ["Play chords with your left hand, and the AI", "improvises the right-hand solo in real time."]),
         membershipflow=("MembershipFlow", "Live · membershipflow.site",
                         ["Tracks golf membership prices from 6 exchanges", "daily and alerts you when your target is hit."])),
@@ -50,7 +50,7 @@ TEXT = {
                                            ("하루 최다", f"{peak:,}회"), ("하루 평균", f"{avg:.1f}회")],
         stats_title=f"{LOGIN} GitHub 통계", commits=lambda n: f"최근 1년 커밋 {n:,}",
         target="목표가 도달 알림",
-        improv=("재즈 즉흥연주 파트너", "2025.11부터 혼자 개발",
+        improv=("Train Your Own Realtime Jazz Improviser", "",
                 ["왼손으로 코드를 치면 AI가 오른손 솔로를", "실시간으로 이어서 연주합니다."]),
         membershipflow=("MembershipFlow", "운영 중 · membershipflow.site",
                         ["골프 회원권 거래소 6곳의 시세를 매일 모아", "차트로 보여주고, 목표가에 닿으면 알립니다."])),
@@ -187,7 +187,9 @@ def art_chart(t, L):
 def card(copy, stack, commits, art, t, L):
     title, note, lines = copy
     b = [f'<rect x=".5" y=".5" width="{W - 1}" height="219" rx="10" fill="{t["card"]}" stroke="{t["line"]}"/>',
-         text(24, 34, title, 16, t["link"], 600), text(386, 34, note, 11, t["sub"], anchor="end")]
+         text(24, 34, title, 16, t["link"], 600)]
+    if note:
+        b.append(text(386, 34, note, 11, t["sub"], anchor="end"))
     b += [text(24, 60 + i * 20, s, 13, t["fg"]) for i, s in enumerate(lines)]
     b += [text(24, 106, stack, 11.5, t["sub"]), text(386, 106, L["commits"](commits), 11.5, t["sub"], anchor="end")]
     return svg(220, title, b + art(t, L))
@@ -210,7 +212,7 @@ def main():
             files = {
                 "stats": stats(user, repos, t, L),
                 "improv": card(L["improv"], "Python · Aria + LoRA · MLX",
-                               commits("realtime-jazz-partner"), art_piano, t, L),
+                               commits("train-your-own-realtime-jazz-improviser"), art_piano, t, L),
                 "membershipflow": card(L["membershipflow"], "Java · Spring Boot · Next.js",
                                        commits("MembershipFlow", "MembershipFlow-front", "MembershipFlow-observability"),
                                        art_chart, t, L),
